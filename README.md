@@ -1,4 +1,8 @@
-# FastRun
+<div align="center">
+  <img src="Brand.png" width="64" alt="FastRun original logo">
+  <h1>FastRun</h1>
+  <p>Workspace automation · Windows x64</p>
+</div>
 
 Workspace automation for Windows x64, part of **Fast'D Familiar**.
 
