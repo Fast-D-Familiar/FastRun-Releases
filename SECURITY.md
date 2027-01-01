@@ -1,0 +1,2 @@
+# Security policy
+Report FastRun vulnerabilities through the repository's private vulnerability reporting feature if available: https://github.com/Fast-D-Familiar/FastRun-Releases/security/advisories/new . If unavailable, request a private contact via a public general-support issue without disclosing any vulnerability details. Include affected version, Windows version, impact, and redacted reproduction details privately. Never post secrets, user data, or private URLs publicly. No fixed response-time SLA is promised. No public Stable build is currently available.

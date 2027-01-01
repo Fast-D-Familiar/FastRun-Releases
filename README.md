@@ -17,3 +17,9 @@ All Rights Reserved.
 Distributed under the Fast'D Familiar Proprietary Software License.
 
 Full approved license will accompany any official release.
+
+## Feedback and security
+- [Report a bug / request a feature / general support](https://github.com/Fast-D-Familiar/FastRun-Releases/issues/new/choose)
+- [Security policy](https://github.com/Fast-D-Familiar/FastRun-Releases/security/policy)
+
+Do not post passwords, private URLs, recovery keys, personal data or security vulnerabilities in public issues.
