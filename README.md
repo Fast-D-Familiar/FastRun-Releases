@@ -23,3 +23,5 @@ Full approved license will accompany any official release.
 - [Security policy](https://github.com/Fast-D-Familiar/FastRun-Releases/security/policy)
 
 Do not post passwords, private URLs, recovery keys, personal data or security vulnerabilities in public issues.
+
+**Private privacy inquiries and support:** [fastdfamiliar@gmail.com](mailto:fastdfamiliar@gmail.com). Use this email for privacy questions, applicable data rights requests, or private assistance. Do not send passwords, recovery keys, session tokens, or unredacted sensitive information; report security vulnerabilities through the private security reporting channel.
